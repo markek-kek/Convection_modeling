@@ -1,0 +1,18 @@
+scp -P 2222  solver_mpi.py markek@127.0.0.1:/home/markek/fenics-project
+scp -P 2222  markek@127.0.0.1:/home/markek/miniforge3/envs/fenicsx/lib/python3.11/site-packages/basix/_basixcpp.pyi .
+scp -P 2222  mesh.h5 markek@127.0.0.1:/home/markek/fenics-old
+
+scp -P 2222 -r markek@127.0.0.1:/home/markek/fenics-project/results .
+
+mpirun -n 4 python3 solver_mpi.py
+
+# сборка docker:
+docker build --no-cache -t fenics_m1 .
+
+# создаем папку для результатов заранее
+mkdir -p results
+
+# запускаем контейнер
+docker run --rm -v $(pwd)/results:/home/fenics/shared/results my_fenics_project mpirun -n 20 python3 solver_mpi.py
+
+docker run --rm -v "$(pwd)/results:/home/fenicsuser/project/results" fenics_m1 mpirun -n 6 python3 solver_mpi.py

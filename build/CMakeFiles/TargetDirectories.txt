@@ -1,0 +1,3 @@
+/Users/maratahmametov/Documents/GitHub/MIPT/modeling_labs/convection_project/build/CMakeFiles/mesh_gmsh.dir
+/Users/maratahmametov/Documents/GitHub/MIPT/modeling_labs/convection_project/build/CMakeFiles/edit_cache.dir
+/Users/maratahmametov/Documents/GitHub/MIPT/modeling_labs/convection_project/build/CMakeFiles/rebuild_cache.dir

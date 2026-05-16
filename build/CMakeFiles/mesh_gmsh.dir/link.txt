@@ -1,0 +1,1 @@
+/usr/bin/c++  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/mesh_gmsh.dir/mesh_gmsh.cpp.o -o mesh_gmsh  /opt/homebrew/lib/libgmsh.dylib
